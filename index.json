@@ -1089,11 +1089,7 @@
       "repository": "https://github.com/1014411313/spoof-proxy",
       "license": "MIT",
       "logo": "https://raw.githubusercontent.com/1014411313/spoof-proxy/design-studio-v1.0.8/design-studio/icons/design-studio.png",
-      "tags": [
-        "ui",
-        "tool",
-        "skill"
-      ],
+      "tags": ["ui", "tool", "skill"],
       "version": "1.0.10"
     }
   ]
